@@ -17,7 +17,7 @@ def load_and_prepare_data():
     
     np.random.seed(42)
     servers = [f'Server_{i:03d}' for i in range(1, 51)]
-    timestamps = pd.date_range(start='2024-10-01', periods=24, freq='H')
+    timestamps = pd.date_range(start='2024-10-01', periods=24, freq='h')
     
     data_list = []
     for server_id in servers:
